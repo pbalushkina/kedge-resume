@@ -1,0 +1,36 @@
+body{
+	background-color: #F6F0D7;
+	font-size: 20px;
+	margin: 10px;
+	padding: 10px;
+}
+
+img{
+	width: 110px;
+	height: 140px;
+}
+h1{ 
+    color: #89986D;
+    font-family: "Archivo Black", sans-serif;
+  	font-weight: 400;
+  	font-style: normal;
+ }
+
+ h2 {
+ 	color: #FFA239;
+ 	font-family: "Archivo Black", sans-serif;
+  	font-weight: 400;
+  	font-style: normal;
+ }
+
+ p{
+ 	font-family: "Quicksand", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+ }
+
+ .network-logo {
+ 	width: 30px;
+ 	height: 30px;
+ }
